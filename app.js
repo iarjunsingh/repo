@@ -1,12 +1,14 @@
-let student = [
-  ["aman", 98],
-  ["arun", 67],
-  ["ajay", 33],
-];
-for (let i = 0; i < student.length; i++) {
-  console.log(`info about student number ${i}`);
+// Qs3. Write a JS program to find the sum of digits in a number.
+// Example : if number = 287152, sum = 25
+let number = 287152;
+let sum = 0;
+let copy = number;
 
-  for (let j = 0; j < student[i].length; j++) {
-    console.log(student[i][j]);
-  }
+while (copy > 0) {
+  digit = copy % 10;
+
+  sum += digit;
+  copy = Math.floor(copy / 10);
+  console.log(copy);
 }
+console.log(sum);
