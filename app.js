@@ -1,14 +1,14 @@
-// Qs3. Write a JS program to find the sum of digits in a number.
-// Example : if number = 287152, sum = 25
-let number = 287152;
-let sum = 0;
-let copy = number;
-
-while (copy > 0) {
-  digit = copy % 10;
-
-  sum += digit;
-  copy = Math.floor(copy / 10);
-  console.log(copy);
-}
-console.log(sum);
+const classInfo = {
+  aman: {
+    grade: "A",
+    city: "Delhi",
+  },
+  anuj: {
+    grade: "B",
+    city: "Ghaziabad",
+  },
+  arun: {
+    grade: "O",
+    city: "Mathura",
+  },
+};
