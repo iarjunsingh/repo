@@ -1,14 +1,3 @@
-const classInfo = {
-  aman: {
-    grade: "A",
-    city: "Delhi",
-  },
-  anuj: {
-    grade: "B",
-    city: "Ghaziabad",
-  },
-  arun: {
-    grade: "O",
-    city: "Mathura",
-  },
-};
+// to generate random number in range of 1 to 100;
+let random = Math.floor(Math.random() * 5 + 1);
+console.log(random);
