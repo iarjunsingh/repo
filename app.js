@@ -1,71 +1,48 @@
-// Qs1. Write a JavaScript function that returns array elements larger than a number
+// Qs1. Write an arrow function named arrayAverage that accepts an array of numbers
+// and returns the average of those numbers.
 
-function largerArray(arr, n) {
-  let newArr = [];
-  for (let i = 0; i < arr.length; i++) {
-    if (arr[i] > n) {
-      newArr.push(arr[i]);
-    }
-  }
-  return newArr;
-}
+// let arr = [2, 4, 6, 7, 9];
 
-// Qs2. Write a JavaScript function to extract unique characters from a string.
-// Example: str = “abcdabcdefgggh”
-// ans = “abcdefgh
+// let arrayAverage = (arr) => {
+//   let sum = 0;
+//   for (let i = 0; i < arr.length; i++) {
+//     sum += arr[i];
+//   }
+//   return sum / arr.length;
+// };
 
-function unque(str) {
-  let ans = "";
-  for (let i = 0; i < str.length; i++) {
-    let char = str[i];
-    if (ans.indexOf(char) == -1) {
-      ans += str[i];
-    }
-  }
-  return ans;
-}
+// Qs2. Write an arrow function named isEven() that takes a single number as argument
+// and returns if it is even or not.
 
-console.log(unque(str) == "abcdefgh");
+// let isEven = (n) => {
+//   if (n % 2 == 0) {
+//     console.log("even");
+//   } else {
+//     console.log("not");
+//   }
+// };
 
-// Qs3. Write a JavaScript function that accepts a list of country names as input and
-// returns the longest country name as output.
-// Example : country = ["Australia", "Germany", "United States of America"]
-// output : "United States of America"
+// console.log(isEven(9));
 
-const country = ["Australia", "Germany", "United States of America"];
+// Qs3. What is the output of the following code
 
-function longestName(country) {
-  let longest_name = country[0];
-  for (let i = 0; i < country.length; i++) {
-    if (country[i].length > longest_name.length) {
-      longest_name = country[i];
-    }
-  }
-  return longest_name;
-}
+// const object = {
+//   message: "Hello, World!",
+//   logMessage() {
+//     console.log(this.message);
+//   },
+// };
+// setTimeout(object.logMessage, 1000);
 
-// Qs4. Write a JavaScript function to count the number of vowels in a String argument
-
-let str = "zaqwsxcdiiiie";
-
-function numberOfVowels(str) {
-  let count = 0;
-  let vowels = "aeiou";
-  for (let i = 0; i < str.length; i++) {
-    for (let j = 0; j < vowels.length; j++) {
-      if (vowels[j] == str[i]) {
-        count++;
-      }
-    }
-  }
-  return count;
-}
-
-// Qs5. Write a JavaScript function to generate a random number within a range (start,
-// end)
-
-function randomNum(start, end) {
-  let diff = end - start;
-  let num = Math.floor(Math.random() * diff) + start + 1;
-  return num;
-}
+// Qs4. What is the output of the following code :
+// let length = 4;
+// function callback() {
+//   console.log(this.length);
+// }
+// const object = {
+//   length: 5,
+//   method(callback) {
+//     callback();
+//   },
+// };
+// object.method(callback, 1, 2);
