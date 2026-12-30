@@ -1,48 +1,51 @@
-// Qs1. Write an arrow function named arrayAverage that accepts an array of numbers
-// and returns the average of those numbers.
+// let students = [
+//   {
+//     name: "Arjun",
+//     marks: 95,
+//   },
+//   {
+//     name: "Ayush",
+//     marks: 98,
+//   },
+//   {
+//     name: "Sultan",
+//     marks: 95,
+//   },
+// ];
 
-// let arr = [2, 4, 6, 7, 9];
+// let gpa = students.map((el) => {
+//   return el.marks / 10;
+// });
 
-// let arrayAverage = (arr) => {
-//   let sum = 0;
-//   for (let i = 0; i < arr.length; i++) {
-//     sum += arr[i];
-//   }
-//   return sum / arr.length;
-// };
+// let num = [1, 2, 3, 4, 5, 6, 7];
 
-// Qs2. Write an arrow function named isEven() that takes a single number as argument
-// and returns if it is even or not.
+// let ans = num.filter((el) => {
+//   return el < 5;
+// });
 
-// let isEven = (n) => {
-//   if (n % 2 == 0) {
-//     console.log("even");
+// console.log(ans);
+
+// let num = [1, 2, 3, 4, 5];
+// let finalValue = num.reduce((res, el) => res + el);
+
+// let num = [2, 3, 4, 5, 6, 9, 7, 4, 3];
+
+// let max = num.reduce((max, el) => {
+//   if (max < el) {
+//     return el;
 //   } else {
-//     console.log("not");
+//     return max;
 //   }
-// };
+// });
 
-// console.log(isEven(9));
+// let num = [101, 20, 40, 120];
 
-// Qs3. What is the output of the following code
+// let x10 = num.every((el) => el % 10 == 0);
 
-// const object = {
-//   message: "Hello, World!",
-//   logMessage() {
-//     console.log(this.message);
-//   },
-// };
-// setTimeout(object.logMessage, 1000);
-
-// Qs4. What is the output of the following code :
-// let length = 4;
-// function callback() {
-//   console.log(this.length);
-// }
-// const object = {
-//   length: 5,
-//   method(callback) {
-//     callback();
-//   },
-// };
-// object.method(callback, 1, 2);
+// let min = num.reduce((min, el) => {
+//   if (min > el) {
+//     return el;
+//   } else {
+//     return min;
+//   }
+// });
