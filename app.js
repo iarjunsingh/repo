@@ -1,51 +1,43 @@
-// let students = [
-//   {
-//     name: "Arjun",
-//     marks: 95,
-//   },
-//   {
-//     name: "Ayush",
-//     marks: 98,
-//   },
-//   {
-//     name: "Sultan",
-//     marks: 95,
-//   },
-// ];
+// Qs1. Square and sum the array elements using the arrow function and then find the
+// average of the array.
 
-// let gpa = students.map((el) => {
-//   return el.marks / 10;
+// let arr = [1, 2, 3, 5, 4, 9];
+
+// function avgOfsqOfSum(arr) {
+//   let sqOfSum = arr.reduce((sun, el) => {
+//     return sun + el * el;
+//   });
+//   return sqOfSum / arr.length;
+// }
+
+// Qs2. Create a new array using the map function whose each element is equal to the
+// original element plus 5.
+
+// let arr = [3, 4, 5, 6, 7, 5, 56, 9];
+
+// let newArr = arr.map((el) => {
+//   return el + 5;
 // });
 
-// let num = [1, 2, 3, 4, 5, 6, 7];
+// Qs3. Create a new array whose elements are in uppercase of words present in the
+// original array.
 
-// let ans = num.filter((el) => {
-//   return el < 5;
+// let arr = ["a", "b", "f", "e"];
+
+// let newArr = arr.map((el) => {
+//   return el.toUpperCase();
 // });
 
-// console.log(ans);
+// Qs4. Write a function called doubleAndReturnArgs which accepts an array and a
+// variable number of arguments. The function should return a new array with the original
+// array values and all of the additional arguments doubled.
 
-// let num = [1, 2, 3, 4, 5];
-// let finalValue = num.reduce((res, el) => res + el);
+// let doubleAndReturnArgs = (arr, ...arg) => {
+//   [...arr, ...arg.map((el) => el * 2)];
+// };
+// doubleAndReturnArgs([1, 2, 3], 4, 4);
 
-// let num = [2, 3, 4, 5, 6, 9, 7, 4, 3];
-
-// let max = num.reduce((max, el) => {
-//   if (max < el) {
-//     return el;
-//   } else {
-//     return max;
-//   }
-// });
-
-// let num = [101, 20, 40, 120];
-
-// let x10 = num.every((el) => el % 10 == 0);
-
-// let min = num.reduce((min, el) => {
-//   if (min > el) {
-//     return el;
-//   } else {
-//     return min;
-//   }
-// });
+// Qs5. Write a function called mergeObjects that accepts two objects and returns a new
+// object which contains all the keys and values of the first object and second object.
+// const mergeObjects = (obj1, obj2) => ({ ...obj1, ...obj2 });
+// console.log(mergeObjects({ a: 1, b: 2 }, { c: 3, d: 4 }));
